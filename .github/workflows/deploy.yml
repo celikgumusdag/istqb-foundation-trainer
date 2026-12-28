@@ -44,6 +44,11 @@ jobs:
           TESTED_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = workflow_run ]; then
+            # Run again after a failed deployment: the release commit is there already.
+            if [ "$(git rev-parse HEAD^)" = "$TESTED_SHA" ] && git log -1 --format=%s | grep -q '^chore: release v'; then
+              echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
             if [ "$(git rev-parse HEAD)" != "$TESTED_SHA" ]; then
               echo "::notice::main has moved on since this commit was tested; its own run will deploy it."
               exit 0
