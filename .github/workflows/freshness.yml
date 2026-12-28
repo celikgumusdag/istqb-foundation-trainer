@@ -1,0 +1,49 @@
+name: Freshness
+
+# Once a month: did an official page behind the questions change? If so, open an
+# issue. The record of the last run lives on the `freshness` branch.
+on:
+  schedule:
+    - cron: '23 6 3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: freshness
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Compare the official pages
+        run: |
+          mkdir -p "$RUNNER_TEMP/state"
+          if git fetch --quiet --depth=1 origin freshness; then
+            git show FETCH_HEAD:pages.json > "$RUNNER_TEMP/state/pages.json"
+          fi
+          node scripts/freshness.mjs "$RUNNER_TEMP/state/pages.json" "$RUNNER_TEMP/report.md"
+      - name: Open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s "$RUNNER_TEMP/report.md" ]; then
+            gh issue create --title "ISTQB pages changed ($(date +%B\ %Y))" --body-file "$RUNNER_TEMP/report.md"
+          fi
+      - name: Remember this run
+        run: |
+          export GIT_INDEX_FILE="$RUNNER_TEMP/index"
+          git --work-tree="$RUNNER_TEMP/state" add --all
+          tree=$(git write-tree)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          commit=$(git commit-tree "$tree" -m "chore: record of the freshness check")
+          git push --force origin "$commit:refs/heads/freshness"

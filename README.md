@@ -56,7 +56,7 @@
 
 ### How the questions are made
 
-They are original, written with the help of AI and checked by automated tests for structure, not by an independent expert. Found a mistake? [Open an issue](https://github.com/celikgumusdag/istqb-foundation-trainer/issues). Before the real exam, also take the free official sample exams on [istqb.org](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/).
+They are original, written with the help of AI and checked by automated tests for structure, not by an independent expert. Once a month a workflow compares the official ISTQB page with the month before and opens an issue when it changed. Found a mistake? [Open an issue](https://github.com/celikgumusdag/istqb-foundation-trainer/issues). Before the real exam, also take the free official sample exams on [istqb.org](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/).
 
 ## Local development
 
@@ -99,7 +99,7 @@ app/
 ├── fonts/      # Red Hat Display and Text (OFL)
 ├── icons/      # App icons
 └── sw.js       # Offline copy
-scripts/        # Local server, versions, badges
+scripts/        # Local server, versions, badges, freshness check
 tests/          # Unit tests, and Playwright in e2e/
 ```
 

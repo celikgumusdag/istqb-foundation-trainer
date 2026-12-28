@@ -16,6 +16,10 @@ Open an issue with the first words of the question, the answer you expect and th
 - Only add at the end. A question's id comes from its place, and people's progress is saved under that id.
 - The right answer should not stand out by its length. The tests check this.
 
+## Official pages change
+
+The Freshness workflow opens an issue when the official ISTQB page changed. Check for a new syllabus version, update what needs it, then close the issue. You can also start it by hand under **Actions**.
+
 ## Where things go
 
 - Rules for exams, scoring and review belong in `app/js/engine.js` and must not touch the DOM. Add a unit test.
