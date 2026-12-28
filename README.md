@@ -20,8 +20,8 @@
 
 <p align="center">
   <br>
-  <a href="https://github.com/celikgumusdag/istqb-foundation-trainer/actions/workflows/test.yml"><img src="https://raw.githubusercontent.com/celikgumusdag/istqb-foundation-trainer/badges/ci.svg" alt="CI status"></a>
-  <a href="https://github.com/celikgumusdag/istqb-foundation-trainer/actions/workflows/deploy.yml"><img src="https://raw.githubusercontent.com/celikgumusdag/istqb-foundation-trainer/badges/deploy.svg" alt="Deploy status"></a>
+  <a href="https://github.com/celikgumusdag/istqb-foundation-trainer/actions/workflows/test.yml"><img src="../../blob/badges/ci.svg?raw=true" alt="CI status"></a>
+  <a href="https://github.com/celikgumusdag/istqb-foundation-trainer/actions/workflows/deploy.yml"><img src="../../blob/badges/deploy.svg?raw=true" alt="Deploy status"></a>
   <br>
 </p>
 
