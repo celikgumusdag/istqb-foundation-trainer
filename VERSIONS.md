@@ -2,6 +2,7 @@
 
 | Version | What changed | Code |
 | :---: | :--- | :---: |
+| **1.0.0** | First release | [code](https://github.com/celikgumusdag/istqb-foundation-trainer/tree/0e90854) |
 
 `package.json` holds the version, and the badge in the README reads it from there. You do not have to do anything for a new version:
 
