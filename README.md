@@ -103,6 +103,8 @@ scripts/        # Local server, versions, badges
 tests/          # Unit tests, and Playwright in e2e/
 ```
 
----
+## Disclaimer
 
-<sub>Unofficial study aid, not affiliated with ISTQB®. Original questions based on the CTFL v4.0.1 syllabus.</sub>
+This is an unofficial study aid. It is not affiliated with, endorsed or sponsored by ISTQB®, which is a registered trademark of the International Software Testing Qualifications Board.
+
+All questions are original, written with the help of AI and based on the CTFL v4.0.1 syllabus. They are not real exam questions and were not reviewed by an independent expert. A good score here does not guarantee that you pass the exam. The app is provided as is, without any warranty.
