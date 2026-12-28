@@ -2,6 +2,7 @@
 
 | Version | What changed | Code |
 | :---: | :--- | :---: |
+| **1.0.4** | Check the official ISTQB page once a month and open an issue when it changed | [compare](https://github.com/celikgumusdag/istqb-foundation-trainer/compare/0471b2e...58826f9) |
 | **1.0.3** | Load the CI and Deploy badges from inside the repository | [compare](https://github.com/celikgumusdag/istqb-foundation-trainer/compare/5228d79...b33c693) |
 | **1.0.2** | Add a disclaimer to the README | [compare](https://github.com/celikgumusdag/istqb-foundation-trainer/compare/74490a7...97644fb) |
 | **1.0.1** | Publish the release when a failed deployment is run again | [compare](https://github.com/celikgumusdag/istqb-foundation-trainer/compare/c70a79c...4d06673) |
