@@ -1,0 +1,20 @@
+{
+  "name": "istqb-foundation-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free, unofficial trainer for the ISTQB Foundation Level (CTFL v4.0) exam",
+  "license": "MIT",
+  "author": "Çelik Gümüşdağ <celikgumusdag@gmail.com>",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

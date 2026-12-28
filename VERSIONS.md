@@ -1,0 +1,9 @@
+# Versions
+
+| Version | What changed | Code |
+| :---: | :--- | :---: |
+
+`package.json` holds the version, and the badge in the README reads it from there. You do not have to do anything for a new version:
+
+- Every deployment raises the last number by one and adds a row to this table from the commit messages. It does so in a commit of its own, so run `git pull` before your next push.
+- For a bigger step, run `npm version minor --no-git-tag-version` (or `major`) and commit it. The deployment then keeps that number.
