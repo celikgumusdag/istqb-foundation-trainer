@@ -2,6 +2,7 @@
 
 | Version | What changed | Code |
 | :---: | :--- | :---: |
+| **1.0.2** | Add a disclaimer to the README | [compare](https://github.com/celikgumusdag/istqb-foundation-trainer/compare/74490a7...97644fb) |
 | **1.0.1** | Publish the release when a failed deployment is run again | [compare](https://github.com/celikgumusdag/istqb-foundation-trainer/compare/c70a79c...4d06673) |
 | **1.0.0** | First release | [code](https://github.com/celikgumusdag/istqb-foundation-trainer/tree/0e90854) |
 
