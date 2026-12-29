@@ -108,3 +108,11 @@ tests/          # Unit tests, and Playwright in e2e/
 This is an unofficial study aid. It is not affiliated with, endorsed or sponsored by ISTQB®, which is a registered trademark of the International Software Testing Qualifications Board.
 
 All questions are original, written with the help of AI and based on the CTFL v4.0.1 syllabus. They are not real exam questions and were not reviewed by an independent expert. A good score here does not guarantee that you pass the exam. The app is provided as is, without any warranty.
+
+## Support
+
+<p align="center">Finding this useful? You can support its development.</p>
+
+<p align="center">
+  <a href="https://github.com/sponsors/celikgumusdag"><img src="docs/sponsor.svg" alt="Sponsor me" width="180"></a>
+</p>
